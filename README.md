@@ -222,3 +222,6 @@ If you found this project useful, consider **starring ⭐ this repository**. It 
 - NumPy
 - BeautifulSoup
 - Scikit-learn
+
+
+The ML project is based on selenium python library to fetch the data from the browser and getting insights from that.
